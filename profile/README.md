@@ -28,12 +28,12 @@ Whether you are automating a broadcast or integrating cameras into a larger AV e
 Find everything you need to build, troubleshoot, and operate your PTZOptics hardware and software:
 
 * 📘 **[Technical Documentation](https://docs.ptzoptics.com/docs/)** — Comprehensive hardware manuals, setup guides, and technical specifications.
-* 💻 **[Developer APIs & Docs](https://docs.ptzoptics.com/dev/)** — API references, control protocols (VISCA, HTTP, etc.), and developer resources.
-* 📦 **[Software & Applications](https://docs.ptzoptics.com/apps/)** — Documentation and direct downloads for PTZOptics desktop and mobile applications.
+* 💻 **[Developer APIs & Docs](https://docs.ptzoptics.com/resources/)** — API references, control protocols (VISCA, HTTP, etc.), and developer resources.
+* 📦 **[Software](https://docs.ptzoptics.com/software/)** — Documentation and direct downloads for PTZOptics desktop and mobile applications.
 * 🧠 **[Knowledge Base](https://docs.ptzoptics.com/articles/)** — Troubleshooting guides, helpful articles, and frequently asked questions.
 
 ---
 
 <div align="center">
-  <em>Need more help? Visit our <a href="https://ptzoptics.com/support/">Support Page</a> or join the conversation in our community.</em>
+  <em>Need more help? Contact our <a href="https://docs.ptzoptics.com/?support">Support Team</a>.</em>
 </div>
